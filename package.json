@@ -1,12 +1,13 @@
 {
   "name": "subtitle-generator",
   "version": "1.0.0",
-  "description": "Auto-generated subtitle generator using speech-to-text",
+  "description": "An intelligent React-based application that automatically generates subtitles from video and audio files using speech recognition technology",
   "private": true,
   "dependencies": {
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "react-scripts": "5.0.1"
+    "react-scripts": "5.0.1",
+    "web-vitals": "^3.5.0"
   },
   "scripts": {
     "start": "react-scripts start",

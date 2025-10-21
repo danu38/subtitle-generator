@@ -9,7 +9,7 @@ An intelligent React-based application that automatically generates subtitles fr
 
 ## Live Demo
 
-[Click here to view live demo](#) (Coming soon)
+  [Click here to view live demo](https://subtitle-generator-443e.onrender.com/)
 
 ## Table of Contents
 
